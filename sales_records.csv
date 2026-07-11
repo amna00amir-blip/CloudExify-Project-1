@@ -1,0 +1,281 @@
+OrderDate,ItemName,Category,City,Revenue,Quantity
+2026-02-01,Water Purifier,Appliances,Multan,74792,4
+2026-02-01,Flip Flops,Footwear,Faisalabad,2016,3
+2026-02-01,Power Bank,Electronics,Islamabad,7755,3
+2026-02-04,Kids T-Shirt,Apparel,Karachi,4392,6
+2026-02-05,Bluetooth Speaker,Electronics,Islamabad,15771,3
+2026-02-05,Gaming Keyboard,Electronics,Karachi,36852,6
+2026-02-06,Gaming Keyboard,Electronics,Faisalabad,13476,3
+2026-02-06,Ceiling Fan,Appliances,Lahore,6509,1
+2026-02-07,Power Bank,Electronics,Islamabad,2051,1
+2026-02-07,Water Purifier,Appliances,Faisalabad,16116,2
+2026-02-08,Ceiling Fan,Appliances,Multan,6131,1
+2026-02-11,Denim Jacket,Apparel,Islamabad,4279,1
+2026-02-12,Wall Shelf,Home & Furniture,Multan,13305,3
+2026-02-13,Ceiling Fan,Appliances,Multan,15924,6
+2026-02-13,Dining Table,Home & Furniture,Faisalabad,50425,5
+2026-02-13,Air Fryer,Appliances,Karachi,82542,6
+2026-02-13,Running Shoes,Footwear,Lahore,17574,3
+2026-02-14,Kids T-Shirt,Apparel,Faisalabad,824,2
+2026-02-14,Kids T-Shirt,Apparel,Faisalabad,2580,6
+2026-02-14,Kids T-Shirt,Apparel,Karachi,2360,5
+2026-02-14,Gaming Keyboard,Electronics,Karachi,6645,1
+2026-02-15,Air Fryer,Appliances,Islamabad,9180,1
+2026-02-16,Bluetooth Speaker,Electronics,Multan,15935,5
+2026-02-16,Air Fryer,Appliances,Lahore,70776,6
+2026-02-16,Power Bank,Electronics,Multan,11982,3
+2026-02-17,Dining Table,Home & Furniture,Multan,20916,1
+2026-02-17,Gaming Keyboard,Electronics,Faisalabad,4105,1
+2026-02-18,Gaming Keyboard,Electronics,Lahore,11218,2
+2026-02-19,Formal Shirt,Apparel,Faisalabad,3102,3
+2026-02-19,Kids T-Shirt,Apparel,Karachi,4674,6
+2026-02-20,Electric Kettle,Appliances,Multan,9759,3
+2026-02-21,Recliner Sofa,Home & Furniture,Islamabad,36694,2
+2026-02-21,Water Purifier,Appliances,Faisalabad,35196,3
+2026-02-21,Power Bank,Electronics,Karachi,4590,3
+2026-02-21,Ceiling Fan,Appliances,Islamabad,20580,5
+2026-02-22,Running Shoes,Footwear,Karachi,10839,3
+2026-02-22,Bluetooth Speaker,Electronics,Islamabad,16605,5
+2026-02-22,Wall Shelf,Home & Furniture,Faisalabad,10568,4
+2026-02-22,Power Bank,Electronics,Faisalabad,6805,5
+2026-02-22,Gaming Keyboard,Electronics,Lahore,27420,6
+2026-02-23,Denim Jacket,Apparel,Karachi,15648,4
+2026-02-23,Water Purifier,Appliances,Islamabad,26826,3
+2026-02-24,Bluetooth Speaker,Electronics,Lahore,24885,5
+2026-02-24,Bluetooth Speaker,Electronics,Multan,11586,2
+2026-02-24,Denim Jacket,Apparel,Lahore,7200,2
+2026-02-24,Kids T-Shirt,Apparel,Multan,2898,6
+2026-02-25,Bluetooth Speaker,Electronics,Multan,5925,3
+2026-02-25,Denim Jacket,Apparel,Islamabad,25580,5
+2026-02-25,Bluetooth Speaker,Electronics,Lahore,22332,4
+2026-02-26,Air Fryer,Appliances,Karachi,10920,1
+2026-02-27,Electric Kettle,Appliances,Faisalabad,12560,4
+2026-02-27,Formal Shirt,Apparel,Faisalabad,1542,1
+2026-02-28,Flip Flops,Footwear,Karachi,3948,6
+2026-02-28,Formal Shirt,Apparel,Karachi,8016,4
+2026-03-01,Wireless Mouse,Electronics,Karachi,2138,2
+2026-03-02,Recliner Sofa,Home & Furniture,Lahore,67724,4
+2026-03-03,Recliner Sofa,Home & Furniture,Karachi,153256,4
+2026-03-04,Gaming Keyboard,Electronics,Multan,13550,2
+2026-03-04,Recliner Sofa,Home & Furniture,Faisalabad,30993,1
+2026-03-04,Bluetooth Speaker,Electronics,Islamabad,6376,4
+2026-03-04,Recliner Sofa,Home & Furniture,Faisalabad,199320,5
+2026-03-05,Denim Jacket,Apparel,Islamabad,4177,1
+2026-03-06,Denim Jacket,Apparel,Islamabad,19284,6
+2026-03-06,Flip Flops,Footwear,Islamabad,4100,5
+2026-03-08,Power Bank,Electronics,Multan,7988,4
+2026-03-09,Kids T-Shirt,Apparel,Lahore,2864,4
+2026-03-09,Flip Flops,Footwear,Karachi,3600,4
+2026-03-10,Dining Table,Home & Furniture,Karachi,67032,4
+2026-03-11,Kids T-Shirt,Apparel,Multan,3305,5
+2026-03-11,Flip Flops,Footwear,Faisalabad,4135,5
+2026-03-11,Recliner Sofa,Home & Furniture,Karachi,77504,2
+2026-03-12,Water Purifier,Appliances,Islamabad,84915,5
+2026-03-12,Dining Table,Home & Furniture,Karachi,111252,6
+2026-03-12,Power Bank,Electronics,Lahore,6678,2
+2026-03-14,Flip Flops,Footwear,Faisalabad,386,1
+2026-03-14,Formal Shirt,Apparel,Faisalabad,9414,6
+2026-03-15,Electric Kettle,Appliances,Karachi,12972,6
+2026-03-15,Power Bank,Electronics,Karachi,5943,3
+2026-03-15,Water Purifier,Appliances,Islamabad,118884,6
+2026-03-16,Bluetooth Speaker,Electronics,Lahore,3450,2
+2026-03-16,Wall Shelf,Home & Furniture,Faisalabad,5913,3
+2026-03-18,Denim Jacket,Apparel,Faisalabad,21728,4
+2026-03-18,Recliner Sofa,Home & Furniture,Multan,139040,4
+2026-03-19,Dining Table,Home & Furniture,Multan,17528,1
+2026-03-19,Wireless Mouse,Electronics,Faisalabad,4040,5
+2026-03-19,Kids T-Shirt,Apparel,Faisalabad,810,1
+2026-03-19,Denim Jacket,Apparel,Faisalabad,15465,5
+2026-03-22,Wall Shelf,Home & Furniture,Lahore,6282,2
+2026-03-23,Running Shoes,Footwear,Faisalabad,10011,3
+2026-03-23,Wall Shelf,Home & Furniture,Faisalabad,8412,3
+2026-03-23,Dining Table,Home & Furniture,Karachi,17825,1
+2026-03-23,Electric Kettle,Appliances,Karachi,9288,6
+2026-03-24,Flip Flops,Footwear,Multan,1760,4
+2026-03-24,Power Bank,Electronics,Multan,4653,3
+2026-03-29,Wireless Mouse,Electronics,Karachi,2790,2
+2026-03-30,Formal Shirt,Apparel,Islamabad,10545,5
+2026-03-31,Dining Table,Home & Furniture,Lahore,33762,3
+2026-03-31,Wireless Mouse,Electronics,Multan,863,1
+2026-03-31,Air Fryer,Appliances,Islamabad,26232,4
+2026-03-31,Kids T-Shirt,Apparel,Faisalabad,3670,5
+2026-04-01,Recliner Sofa,Home & Furniture,Faisalabad,35438,2
+2026-04-01,Formal Shirt,Apparel,Lahore,8862,6
+2026-04-01,Running Shoes,Footwear,Lahore,30972,6
+2026-04-01,Wireless Mouse,Electronics,Lahore,4380,5
+2026-04-01,Bluetooth Speaker,Electronics,Karachi,5392,1
+2026-04-01,Ceiling Fan,Appliances,Lahore,11828,2
+2026-04-01,Wireless Mouse,Electronics,Faisalabad,6260,4
+2026-04-01,Gaming Keyboard,Electronics,Islamabad,2412,1
+2026-04-02,Dining Table,Home & Furniture,Lahore,39705,3
+2026-04-02,Ceiling Fan,Appliances,Multan,41466,6
+2026-04-03,Bluetooth Speaker,Electronics,Islamabad,10848,3
+2026-04-04,Flip Flops,Footwear,Islamabad,3352,4
+2026-04-05,Water Purifier,Appliances,Multan,99432,6
+2026-04-05,Dining Table,Home & Furniture,Lahore,45441,3
+2026-04-05,Running Shoes,Footwear,Multan,6434,1
+2026-04-05,Electric Kettle,Appliances,Lahore,7060,4
+2026-04-05,Denim Jacket,Apparel,Faisalabad,6408,2
+2026-04-06,Electric Kettle,Appliances,Lahore,11898,3
+2026-04-06,Denim Jacket,Apparel,Karachi,6798,2
+2026-04-06,Recliner Sofa,Home & Furniture,Lahore,60652,2
+2026-04-06,Bluetooth Speaker,Electronics,Faisalabad,3675,1
+2026-04-06,Dining Table,Home & Furniture,Lahore,92120,5
+2026-04-06,Ceiling Fan,Appliances,Faisalabad,26168,4
+2026-04-07,Kids T-Shirt,Apparel,Islamabad,4680,6
+2026-04-07,Flip Flops,Footwear,Islamabad,3396,6
+2026-04-07,Gaming Keyboard,Electronics,Lahore,6910,1
+2026-04-07,Ceiling Fan,Appliances,Lahore,32165,5
+2026-04-08,Dining Table,Home & Furniture,Karachi,70040,5
+2026-04-08,Dining Table,Home & Furniture,Islamabad,74988,4
+2026-04-08,Denim Jacket,Apparel,Faisalabad,10874,2
+2026-04-09,Power Bank,Electronics,Lahore,1941,1
+2026-04-09,Running Shoes,Footwear,Faisalabad,4371,1
+2026-04-09,Denim Jacket,Apparel,Multan,21360,5
+2026-04-11,Bluetooth Speaker,Electronics,Karachi,8128,4
+2026-04-11,Gaming Keyboard,Electronics,Lahore,10918,2
+2026-04-11,Denim Jacket,Apparel,Faisalabad,15840,3
+2026-04-11,Denim Jacket,Apparel,Karachi,7550,2
+2026-04-13,Air Fryer,Appliances,Multan,76824,6
+2026-04-13,Wireless Mouse,Electronics,Karachi,5320,4
+2026-04-13,Flip Flops,Footwear,Karachi,352,1
+2026-04-13,Gaming Keyboard,Electronics,Faisalabad,24750,5
+2026-04-14,Electric Kettle,Appliances,Multan,12460,5
+2026-04-14,Water Purifier,Appliances,Lahore,108816,6
+2026-04-14,Running Shoes,Footwear,Lahore,16355,5
+2026-04-16,Water Purifier,Appliances,Karachi,37008,4
+2026-04-16,Denim Jacket,Apparel,Karachi,25602,6
+2026-04-17,Power Bank,Electronics,Islamabad,10563,3
+2026-04-18,Ceiling Fan,Appliances,Islamabad,7944,2
+2026-04-18,Wall Shelf,Home & Furniture,Islamabad,4455,1
+2026-04-20,Denim Jacket,Apparel,Islamabad,26550,5
+2026-04-20,Dining Table,Home & Furniture,Faisalabad,60415,5
+2026-04-21,Recliner Sofa,Home & Furniture,Lahore,21665,1
+2026-04-21,Air Fryer,Appliances,Karachi,91686,6
+2026-04-24,Wall Shelf,Home & Furniture,Multan,3282,2
+2026-04-24,Flip Flops,Footwear,Lahore,2905,5
+2026-04-25,Running Shoes,Footwear,Multan,14187,3
+2026-04-25,Denim Jacket,Apparel,Karachi,19912,4
+2026-04-26,Electric Kettle,Appliances,Islamabad,8772,4
+2026-04-26,Kids T-Shirt,Apparel,Islamabad,626,1
+2026-04-28,Denim Jacket,Apparel,Karachi,9945,3
+2026-04-29,Formal Shirt,Apparel,Karachi,5535,5
+2026-04-29,Kids T-Shirt,Apparel,Karachi,3210,6
+2026-04-30,Dining Table,Home & Furniture,Faisalabad,15564,1
+2026-04-30,Denim Jacket,Apparel,Multan,20644,4
+2026-04-30,Formal Shirt,Apparel,Islamabad,1512,1
+2026-04-30,Kids T-Shirt,Apparel,Faisalabad,828,1
+2026-04-30,Kids T-Shirt,Apparel,Faisalabad,2244,4
+2026-05-01,Formal Shirt,Apparel,Lahore,3993,3
+2026-05-01,Running Shoes,Footwear,Karachi,27985,5
+2026-05-03,Dining Table,Home & Furniture,Lahore,16034,2
+2026-05-03,Denim Jacket,Apparel,Faisalabad,16476,3
+2026-05-04,Gaming Keyboard,Electronics,Lahore,5085,1
+2026-05-04,Wall Shelf,Home & Furniture,Faisalabad,18738,6
+2026-05-05,Flip Flops,Footwear,Karachi,1618,2
+2026-05-05,Electric Kettle,Appliances,Multan,8660,4
+2026-05-06,Denim Jacket,Apparel,Karachi,8337,3
+2026-05-06,Air Fryer,Appliances,Faisalabad,57000,4
+2026-05-07,Dining Table,Home & Furniture,Islamabad,14437,1
+2026-05-07,Wall Shelf,Home & Furniture,Lahore,6472,4
+2026-05-07,Running Shoes,Footwear,Islamabad,3314,1
+2026-05-08,Recliner Sofa,Home & Furniture,Islamabad,101754,3
+2026-05-09,Ceiling Fan,Appliances,Faisalabad,6424,1
+2026-05-10,Ceiling Fan,Appliances,Karachi,20214,3
+2026-05-11,Kids T-Shirt,Apparel,Multan,2304,3
+2026-05-11,Ceiling Fan,Appliances,Islamabad,8452,2
+2026-05-11,Wall Shelf,Home & Furniture,Karachi,4417,1
+2026-05-11,Wall Shelf,Home & Furniture,Karachi,16830,5
+2026-05-12,Air Fryer,Appliances,Karachi,44708,4
+2026-05-13,Wall Shelf,Home & Furniture,Lahore,10182,6
+2026-05-13,Wall Shelf,Home & Furniture,Karachi,12576,4
+2026-05-13,Running Shoes,Footwear,Karachi,12664,4
+2026-05-13,Wall Shelf,Home & Furniture,Karachi,7521,3
+2026-05-13,Air Fryer,Appliances,Karachi,90078,6
+2026-05-14,Formal Shirt,Apparel,Faisalabad,1137,1
+2026-05-15,Water Purifier,Appliances,Faisalabad,59742,3
+2026-05-15,Air Fryer,Appliances,Lahore,12153,1
+2026-05-15,Denim Jacket,Apparel,Faisalabad,4448,2
+2026-05-15,Formal Shirt,Apparel,Lahore,13665,5
+2026-05-16,Electric Kettle,Appliances,Islamabad,8277,3
+2026-05-17,Denim Jacket,Apparel,Karachi,15580,4
+2026-05-18,Wall Shelf,Home & Furniture,Multan,12138,3
+2026-05-18,Formal Shirt,Apparel,Faisalabad,4731,3
+2026-05-18,Running Shoes,Footwear,Faisalabad,16386,6
+2026-05-18,Recliner Sofa,Home & Furniture,Faisalabad,26920,1
+2026-05-20,Kids T-Shirt,Apparel,Karachi,4746,6
+2026-05-20,Air Fryer,Appliances,Lahore,7482,1
+2026-05-21,Water Purifier,Appliances,Multan,46884,3
+2026-05-21,Bluetooth Speaker,Electronics,Lahore,3242,1
+2026-05-22,Running Shoes,Footwear,Lahore,20770,5
+2026-05-22,Electric Kettle,Appliances,Faisalabad,4767,3
+2026-05-22,Kids T-Shirt,Apparel,Islamabad,1338,3
+2026-05-26,Water Purifier,Appliances,Islamabad,53931,3
+2026-05-26,Denim Jacket,Apparel,Islamabad,24765,5
+2026-05-26,Ceiling Fan,Appliances,Lahore,31270,5
+2026-05-27,Denim Jacket,Apparel,Islamabad,21920,5
+2026-05-27,Gaming Keyboard,Electronics,Faisalabad,15675,5
+2026-05-27,Ceiling Fan,Appliances,Islamabad,14572,4
+2026-05-27,Formal Shirt,Apparel,Faisalabad,9858,6
+2026-05-27,Gaming Keyboard,Electronics,Islamabad,31355,5
+2026-05-29,Dining Table,Home & Furniture,Karachi,21162,2
+2026-05-30,Running Shoes,Footwear,Karachi,2919,1
+2026-05-31,Kids T-Shirt,Apparel,Multan,2844,6
+2026-05-31,Dining Table,Home & Furniture,Faisalabad,82276,4
+2026-05-31,Electric Kettle,Appliances,Multan,10068,4
+2026-05-31,Denim Jacket,Apparel,Lahore,6570,2
+2026-05-31,Formal Shirt,Apparel,Multan,1638,1
+2026-06-02,Denim Jacket,Apparel,Multan,8062,2
+2026-06-02,Wall Shelf,Home & Furniture,Islamabad,4087,1
+2026-06-04,Ceiling Fan,Appliances,Faisalabad,9609,3
+2026-06-04,Running Shoes,Footwear,Islamabad,26195,5
+2026-06-05,Water Purifier,Appliances,Karachi,57030,3
+2026-06-06,Wall Shelf,Home & Furniture,Lahore,6640,4
+2026-06-06,Power Bank,Electronics,Lahore,9945,3
+2026-06-06,Water Purifier,Appliances,Multan,9198,1
+2026-06-07,Power Bank,Electronics,Faisalabad,14050,5
+2026-06-07,Bluetooth Speaker,Electronics,Lahore,8106,2
+2026-06-07,Dining Table,Home & Furniture,Karachi,55340,5
+2026-06-08,Recliner Sofa,Home & Furniture,Multan,149740,5
+2026-06-08,Electric Kettle,Appliances,Faisalabad,2181,1
+2026-06-09,Bluetooth Speaker,Electronics,Lahore,13208,4
+2026-06-10,Wall Shelf,Home & Furniture,Multan,17985,5
+2026-06-10,Denim Jacket,Apparel,Lahore,2572,1
+2026-06-10,Kids T-Shirt,Apparel,Multan,4135,5
+2026-06-10,Bluetooth Speaker,Electronics,Karachi,10460,4
+2026-06-11,Ceiling Fan,Appliances,Multan,16998,6
+2026-06-12,Bluetooth Speaker,Electronics,Karachi,11404,4
+2026-06-12,Kids T-Shirt,Apparel,Karachi,3714,6
+2026-06-12,Air Fryer,Appliances,Faisalabad,20346,3
+2026-06-13,Water Purifier,Appliances,Lahore,11362,1
+2026-06-13,Running Shoes,Footwear,Lahore,15824,4
+2026-06-13,Ceiling Fan,Appliances,Multan,26436,4
+2026-06-13,Gaming Keyboard,Electronics,Faisalabad,10284,2
+2026-06-15,Kids T-Shirt,Apparel,Karachi,3132,6
+2026-06-16,Kids T-Shirt,Apparel,Multan,4824,6
+2026-06-18,Bluetooth Speaker,Electronics,Multan,5808,1
+2026-06-18,Wireless Mouse,Electronics,Karachi,5229,3
+2026-06-18,Power Bank,Electronics,Islamabad,16884,6
+2026-06-19,Air Fryer,Appliances,Lahore,15353,1
+2026-06-19,Denim Jacket,Apparel,Islamabad,11960,4
+2026-06-20,Recliner Sofa,Home & Furniture,Lahore,39842,1
+2026-06-21,Ceiling Fan,Appliances,Faisalabad,10863,3
+2026-06-21,Electric Kettle,Appliances,Multan,3660,2
+2026-06-21,Gaming Keyboard,Electronics,Faisalabad,10072,4
+2026-06-22,Gaming Keyboard,Electronics,Faisalabad,23340,5
+2026-06-23,Running Shoes,Footwear,Karachi,7372,2
+2026-06-24,Gaming Keyboard,Electronics,Faisalabad,21040,4
+2026-06-24,Water Purifier,Appliances,Karachi,12071,1
+2026-06-24,Denim Jacket,Apparel,Karachi,14136,6
+2026-06-25,Recliner Sofa,Home & Furniture,Multan,57336,3
+2026-06-26,Power Bank,Electronics,Karachi,6794,2
+2026-06-26,Dining Table,Home & Furniture,Multan,16408,2
+2026-06-27,Bluetooth Speaker,Electronics,Multan,12858,3
+2026-06-27,Electric Kettle,Appliances,Karachi,15090,5
+2026-06-28,Running Shoes,Footwear,Karachi,13953,3
+2026-06-28,Gaming Keyboard,Electronics,Islamabad,33900,6
+2026-06-30,Gaming Keyboard,Electronics,Multan,9624,4
+2026-06-30,Running Shoes,Footwear,Karachi,29970,5
+2026-06-30,Denim Jacket,Apparel,Multan,5014,2
+2026-06-30,Flip Flops,Footwear,Islamabad,3720,6
+2026-07-01,Wireless Mouse,Electronics,Faisalabad,2676,2
